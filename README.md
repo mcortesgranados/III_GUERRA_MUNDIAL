@@ -7,7 +7,8 @@ Sitio web estático que recopila información detallada y específica sobre el *
 | Página | Descripción |
 | --- | --- |
 | `index.html` | Radiografía global: 12.187 ojivas, distribución por país y claves de 2026 |
-| `eeuu.html` | Informe detallado de EE. UU.: tríada, ojivas, modernización, despliegue en Europa y doctrina |
+| `eeuu.html` | Página monográfica del arsenal nuclear de EE. UU.: tríada, ojivas, modernización, despliegue en Europa, doctrina y evolución histórica 1945–2026 |
+| `historia.html` | Series históricas 1945–2026 con gráficos interactivos (ECharts): inventario mundial, arsenal por país, EE. UU. frente a Rusia y cuota estadounidense |
 | `rusia.html` | Rusia: fuerzas estratégicas y no estratégicas, Oreshnik, Burevestnik |
 | `china.html` | China: expansión, campos de silos y nuevos sistemas |
 | `reino-unido.html` | Reino Unido: Vanguard, Dreadnought y F-35A para la OTAN |
@@ -29,6 +30,7 @@ Sitio web estático que recopila información detallada y específica sobre el *
 .
 ├── index.html
 ├── eeuu.html
+├── historia.html
 ├── rusia.html · china.html · reino-unido.html · francia.html
 ├── india.html · pakistan.html · corea-del-norte.html · israel.html
 ├── control-de-armas.html
@@ -37,12 +39,15 @@ Sitio web estático que recopila información detallada y específica sobre el *
 ├── assets/
 │   ├── css/style.css
 │   ├── js/site.js
+│   ├── js/charts.js
+│   ├── js/nuclear-history.js
+│   ├── js/vendor/echarts.min.js
 │   └── img/favicon.svg
 ├── .nojekyll
 └── README.md
 ```
 
-HTML, CSS y JavaScript sin dependencias externas ni paso de compilación.
+HTML, CSS y JavaScript sin paso de compilación ni peticiones a CDN: ECharts (Apache 2.0) se sirve localmente desde `assets/js/vendor/echarts.min.js`. Las series históricas 1945–2026 están en `assets/js/nuclear-history.js` (FAS Nuclear Notebook vía Our World in Data).
 
 ## Publicación en GitHub Pages
 

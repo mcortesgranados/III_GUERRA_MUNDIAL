@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Historia del arsenal nuclear (1945–2026) — III Guerra Mundial</title>
+<meta name="description" content="Series históricas del arsenal nuclear mundial año a año desde 1945 hasta 2026: inventario total, arsenal militar por país, EE. UU. frente a Rusia y cuota estadounidense. Gráficos interactivos con ECharts.">
+<meta name="theme-color" content="#070b14">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html">
+      <img class="brand-mark" src="assets/img/favicon.svg" alt="">
+      <span class="brand-text"><b>III Guerra Mundial</b><span>Observatorio nuclear</span></span>
+    </a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="menu-principal">Menú</button>
+    <nav class="site-nav" id="menu-principal" aria-label="Principal">
+      <ul>
+        <li><a href="index.html">Inicio</a></li>
+        <li><a href="eeuu.html">EE. UU.</a></li>
+        <li><a href="rusia.html">Rusia</a></li>
+        <li><a href="china.html">China</a></li>
+        <li><a href="reino-unido.html">Reino Unido</a></li>
+        <li><a href="francia.html">Francia</a></li>
+        <li><a href="india.html">India</a></li>
+        <li><a href="pakistan.html">Pakistán</a></li>
+        <li><a href="corea-del-norte.html">Corea del Norte</a></li>
+        <li><a href="israel.html">Israel</a></li>
+        <li><a href="historia.html" aria-current="page">Historia</a></li>
+        <li><a href="control-de-armas.html">Control de armas</a></li>
+        <li><a href="fuentes.html">Fuentes</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<section class="hero compact">
+  <div class="wrap">
+    <p class="breadcrumb"><a href="index.html">Inicio</a> / Historia</p>
+    <span class="eyebrow">Series históricas · 1945–2026</span>
+    <h1>Ocho décadas acumulando ojivas</h1>
+    <p class="lead">El mundo llegó a tener más de 70.000 ojivas nucleares en 1986. Hoy quedan unas 12.187. Estos gráficos interactivos reconstruyen año a año cómo se llegó al máximo, cómo fue el desarme y por qué la tendencia ha dejado de ser a la baja.</p>
+    <div class="meta-row">
+      <span class="pill">Datos: <b>FAS Nuclear Notebook</b> vía <b>Our World in Data</b></span>
+      <span class="pill">Serie anual <b>1945–2026</b></span>
+      <span class="pill">Gráficos: <b>Apache ECharts</b></span>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="t-cifras">
+  <div class="wrap">
+    <div class="stat-grid">
+      <div class="stat amber"><span class="num">70.374</span><span class="label">Máximo histórico de ojivas</span><span class="sub">Inventario mundial en 1986</span></div>
+      <div class="stat cyan"><span class="num">12.187</span><span class="label">Ojivas en 2026</span><span class="sub">−83 % desde el máximo de 1986</span></div>
+      <div class="stat red"><span class="num">31.255</span><span class="label">Máximo de EE. UU.</span><span class="sub">Alcanzado en 1967; hoy conserva 3.700</span></div>
+      <div class="stat green"><span class="num">38 %</span><span class="label">Cuota de EE. UU. del arsenal militar mundial</span><span class="sub">En 1960 representaba el 91,5 %</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="t-mundo">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">1 · La curva mundial</span>
+      <h2 id="t-mundo">Primero la burbuja, después el desarme</h2>
+      <p>Inventario total mundial (arsenal militar más ojivas retiradas pendientes de desmantelar), 1945–2026.</p>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3>Ojivas nucleares en el mundo</h3>
+        <span class="unit">inventario total · 1945–2026</span>
+      </div>
+      <div id="chart-mundo" class="chart" role="img" aria-label="Gráfico lineal del inventario mundial de ojivas nucleares entre 1945 y 2026. Máximo de 70.374 en 1986; 12.187 en 2026."></div>
+      <p class="chart-note">Fuente: FAS Nuclear Notebook / Federation of American Scientists, compilado por Our World in Data. Pasa el cursor para ver cada año.</p>
+    </div>
+
+    <div class="split" style="margin-top:24px">
+      <div>
+        <p>La curva tiene tres partes claras. Entre 1945 y 1967, Estados Unidos acumuló ojivas a un ritmo sin precedentes hasta superar las 31.000. A partir de los años sesenta, la Unión Soviética tomó el relevo y llevó al mundo a su <strong>máximo histórico: 70.374 ojivas en 1986</strong>.</p>
+        <p>El final de la Guerra Fría abrió una caída acelerada: en 1995 el inventario mundial se había reducido casi un 40 % respecto al pico y en 2010 ya estaba por debajo de la mitad. Desde entonces, el desmantelamiento de ojivas retiradas avanza más despacio que el despliegue de armas nuevas.</p>
+      </div>
+      <div class="panel">
+        <h3>Tres hitos en un gráfico</h3>
+        <ul class="timeline">
+          <li><span class="when">1967</span><span class="what">Máximo de Estados Unidos</span><p>31.255 ojivas. La cima de una sola potencia.</p></li>
+          <li><span class="when">1986</span><span class="what">Máximo mundial</span><p>70.374 ojivas. La URSS supera las 40.000.</p></li>
+          <li><span class="when">2026</span><span class="what">12.187 ojivas</span><p>Un 83 % menos que el pico; tendencia al alza en ojivas utilizables.</p></li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="t-paises">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">2 · Los arsenales</span>
+      <h2 id="t-paises">Cada país, su propia trayectoria</h2>
+      <p>Arsenal militar por país (sin contar ojivas retiradas), 1945–2026. Usa la barra inferior o la rueda del ratón para hacer zoom y la leyenda para mostrar u ocultar países.</p>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3>Arsenal militar por país</h3>
+        <span class="unit">ojivas · 1945–2026</span>
+      </div>
+      <div id="chart-paises" class="chart tall" role="img" aria-label="Gráfico lineal comparativo del arsenal militar de Estados Unidos, Rusia, China, Francia, Reino Unido, India, Pakistán, Israel y Corea del Norte entre 1945 y 2026."></div>
+      <p class="chart-note">Fuente: FAS Nuclear Notebook / OWID. La serie excluye las ojivas retiradas en espera de desmantelamiento.</p>
+    </div>
+
+    <div class="card-grid" style="margin-top:24px">
+      <div class="card">
+        <span class="tag">EE. UU.</span>
+        <h3>Del pico de 1967 al 3.700 actual</h3>
+        <p>Como el mundo, Estados Unidos alcanzó su máximo en 1967, pero su desarme comenzó antes: en 1990 ya había bajado a 21.392 ojivas.</p>
+      </div>
+      <div class="card">
+        <span class="tag">Rusia (URSS)</span>
+        <h3>Cuarenta mil ojivas</h3>
+        <p>La URSS superó a EE. UU. en la década de 1980 y mantuvo el primer puesto hasta la disolución de la Unión. Hoy tiene 4.400.</p>
+      </div>
+      <div class="card">
+        <span class="tag">China</span>
+        <h3>La única gran expansión</h3>
+        <p>Mientras las dos potencias recortaban, China pasó de unas 230 ojivas en los años noventa a 620 en 2026, con una curva que se acelera desde 2020.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="t-duelo">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">3 · El pulso de dos potencias</span>
+      <h2 id="t-duelo">EE. UU. frente a la URSS y Rusia</h2>
+      <p>Las dos curvas que explican el 86 % de todo el arsenal mundial.</p>
+    </div>
+
+    <div class="chart-card">
+      <div class="chart-head">
+        <h3>Estados Unidos vs. Rusia (URSS)</h3>
+        <span class="unit">ojivas en arsenal militar · 1945–2026</span>
+      </div>
+      <div id="chart-duelo" class="chart" role="img" aria-label="Gráfico lineal comparativo entre el arsenal militar de Estados Unidos y el de Rusia desde 1945 hasta 2026."></div>
+      <p class="chart-note">Los puntos marcan el máximo de cada país: 31.255 para EE. UU. (1967) y 40.159 para la URSS (1986).</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="t-tabla">
+  <div class="wrap">
+    <div class="section-head">
+      <span class="kicker">4 · Los datos</span>
+      <h2 id="t-tabla">Cifras seleccionadas por año</h2>
+      <p>Instantáneas del arsenal militar por país y del inventario mundial total (en ojivas).</p>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead>
+          <tr>
+            <th scope="col">Año</th><th scope="col" class="num">Mundo*</th><th scope="col" class="num">EE. UU.</th><th scope="col" class="num">Rusia</th><th scope="col" class="num">China</th><th scope="col" class="num">Francia</th><th scope="col" class="num">R. Unido</th><th scope="col" class="num">India</th><th scope="col" class="num">Pakistán</th><th scope="col" class="num">Israel</th><th scope="col" class="num">C. del Norte</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr><td>1945</td><td class="num">6</td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+          <tr><td>1950</td><td class="num">374</td><td class="num">299</td><td class="num">5</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+          <tr><td>1955</td><td class="num">3.267</td><td class="num">2.422</td><td class="num">200</td><td class="num">0</td><td class="num">0</td><td class="num">10</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+          <tr><td>1960</td><td class="num">22.144</td><td class="num">18.638</td><td class="num">1.627</td><td class="num">0</td><td class="num">0</td><td class="num">105</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">0</td></tr>
+          <tr><td>1967</td><td class="num">39.990</td><td class="num">31.255</td><td class="num">8.400</td><td class="num">25</td><td class="num">36</td><td class="num">355</td><td class="num">0</td><td class="num">0</td><td class="num">2</td><td class="num">0</td></tr>
+          <tr><td>1970</td><td class="num">38.799</td><td class="num">26.008</td><td class="num">11.736</td><td class="num">75</td><td class="num">36</td><td class="num">375</td><td class="num">0</td><td class="num">0</td><td class="num">8</td><td class="num">0</td></tr>
+          <tr><td>1980</td><td class="num">55.352</td><td class="num">24.104</td><td class="num">30.665</td><td class="num">205</td><td class="num">250</td><td class="num">500</td><td class="num">0</td><td class="num">0</td><td class="num">31</td><td class="num">0</td></tr>
+          <tr><td>1986</td><td class="num">70.374</td><td class="num">23.317</td><td class="num">40.159</td><td class="num">224</td><td class="num">355</td><td class="num">350</td><td class="num">0</td><td class="num">0</td><td class="num">44</td><td class="num">0</td></tr>
+          <tr><td>1990</td><td class="num">61.229</td><td class="num">21.392</td><td class="num">32.980</td><td class="num">232</td><td class="num">505</td><td class="num">350</td><td class="num">0</td><td class="num">0</td><td class="num">53</td><td class="num">0</td></tr>
+          <tr><td>1995</td><td class="num">42.366</td><td class="num">10.904</td><td class="num">18.179</td><td class="num">234</td><td class="num">500</td><td class="num">234</td><td class="num">0</td><td class="num">0</td><td class="num">63</td><td class="num">0</td></tr>
+          <tr><td>2000</td><td class="num">34.004</td><td class="num">10.577</td><td class="num">12.188</td><td class="num">232</td><td class="num">470</td><td class="num">280</td><td class="num">13</td><td class="num">14</td><td class="num">72</td><td class="num">0</td></tr>
+          <tr><td>2010</td><td class="num">21.234</td><td class="num">5.066</td><td class="num">5.215</td><td class="num">240</td><td class="num">300</td><td class="num">225</td><td class="num">80</td><td class="num">90</td><td class="num">80</td><td class="num">0</td></tr>
+          <tr><td>2020</td><td class="num">13.145</td><td class="num">3.750</td><td class="num">4.310</td><td class="num">350</td><td class="num">290</td><td class="num">225</td><td class="num">150</td><td class="num">160</td><td class="num">90</td><td class="num">15</td></tr>
+          <tr><td><strong>2026</strong></td><td class="num"><strong>12.187</strong></td><td class="num"><strong>3.700</strong></td><td class="num"><strong>4.400</strong></td><td class="num"><strong>620</strong></td><td class="num"><strong>290</strong></td><td class="num"><strong>225</strong></td><td class="num"><strong>190</strong></td><td class="num"><strong>170</strong></td><td class="num"><strong>90</strong></td><td class="num"><strong>60</strong></td></tr>
+        </tbody>
+      </table>
+      <small style="display:block;padding:0 16px 14px;color:var(--dim)">* La columna «Mundo» es el inventario total (incluye ojivas retiradas); las columnas por país son el arsenal militar, por lo que su suma (9.745 en 2026) no coincide con el total mundial (12.187). Fuente: FAS Nuclear Notebook / Our World in Data, descargado el 17 de diciembre de 2026.</small>
+    </div>
+
+    <div class="callout cyan" style="margin-top:24px">
+      <span class="title">Cómo leer estas series</span>
+      <p>Las cifras de 1945–2025 proceden de la recopilación anual del <em>Nuclear Notebook</em> de la FAS que publica Our World in Data; las de 2026 coinciden con el SIPRI Yearbook 2026. Las series históricas son estimaciones revisables: pequeñas diferencias entre gráficos y fichas de país (por ejemplo, Francia con 290 aquí y 370 en su ficha) se deben a que las series por país no incluyen ojivas retiradas.</p>
+    </div>
+
+    <div class="sources" style="margin-top:22px">
+      <ol>
+        <li>Our World in Data. <em>Estimated nuclear warhead stockpiles</em> (datos de FAS Nuclear Notebook). <a href="https://ourworldindata.org/grapher/nuclear-warhead-stockpiles-lines">ourworldindata.org/grapher/nuclear-warhead-stockpiles-lines</a></li>
+        <li>Federation of American Scientists. <em>Status of World Nuclear Forces</em>. <a href="https://fas.org/initiative/status-world-nuclear-forces/">fas.org</a></li>
+        <li>SIPRI (2026). <em>SIPRI Yearbook 2026</em>, cap. 8. <a href="https://www.sipri.org/yearbook/2026/08">sipri.org</a></li>
+      </ol>
+    </div>
+
+    <div class="page-nav">
+      <a href="index.html"><span class="dir">← Inicio</span>Volver a la portada</a>
+      <a href="eeuu.html"><span class="dir">Informe monográfico →</span>Estados Unidos</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h4>Observatorio nuclear · III Guerra Mundial</h4>
+        <p>Recopilación en español sobre el estado actual del armamento nuclear en el mundo, con especial atención a Estados Unidos. Sitio estático publicado con GitHub Pages.</p>
+      </div>
+      <div>
+        <h4>Países</h4>
+        <ul>
+          <li><a href="eeuu.html">Estados Unidos</a></li>
+          <li><a href="rusia.html">Rusia</a></li>
+          <li><a href="china.html">China</a></li>
+          <li><a href="francia.html">Francia</a></li>
+          <li><a href="reino-unido.html">Reino Unido</a></li>
+          <li><a href="india.html">India</a> · <a href="pakistan.html">Pakistán</a></li>
+          <li><a href="israel.html">Israel</a> · <a href="corea-del-norte.html">Corea del Norte</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Referencia</h4>
+        <ul>
+          <li><a href="historia.html">Historia (1945–2026)</a></li>
+          <li><a href="control-de-armas.html">Control de armas y tratados</a></li>
+          <li><a href="fuentes.html">Fuentes y metodología</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>Datos a enero de 2026 · Última actualización: 17 de diciembre de 2026</span>
+      <span>Fuentes primarias: SIPRI · FAS · Bulletin of the Atomic Scientists · CRS · CBO · NNSA</span>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/vendor/echarts.min.js"></script>
+<script src="assets/js/nuclear-history.js"></script>
+<script src="assets/js/charts.js"></script>
+<script src="assets/js/site.js"></script>
+</body>
+</html>
